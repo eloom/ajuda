@@ -39,7 +39,7 @@ Catálogo dos módulos Magento elOOm. Cada página traz requisitos do `composer.
 ## Loja
 
 - [Checkout](/modulos/checkout) — Checkout para Magento
-- [GDPR](/modulos/gdpr) — GDPR para Magento
+- [GDPR](/modulos/gdpr) — Privacidade, exportação e exclusão de dados pessoais (LGPD)
 - [Gift Wrap](/modulos/giftwrap) — GiftWrap para Magento
 - [Geolocation](/modulos/geolocation) — Geolocation para Magento
 - [Layered Navigation](/modulos/layered-navigation) — Layered Navigation para Magento
