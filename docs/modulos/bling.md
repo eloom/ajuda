@@ -8,7 +8,7 @@ description: "Bling para Magento"
 ::: warning Documentação parcial: esta página usa o material público já disponível no repositório. Algumas seções ainda podem estar incompletas.
 :::
 
-Integração do Magento 2 com o Bling ERP.
+Integração do Magento 2 com o Bling ERP. A NF-e de saída do pedido fica no módulo [Bling NF-e](/modulos/bling-nfe).
 
 - Pacote Composer: `eloom/module-bling`
 - Módulo Magento: `Eloom_Bling`

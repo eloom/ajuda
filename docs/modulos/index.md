@@ -26,7 +26,7 @@ Catálogo dos módulos Magento elOOm. Cada página traz requisitos do `composer.
 ## ERP
 
 - [Bling](/modulos/bling) — Bling para Magento
-- [Bling NF-e](/modulos/bling-nfe) — Bling NF-e para Magento
+- [Bling NF-e](/modulos/bling-nfe) — Geração da NF-e de saída no Bling a partir do pedido Magento
 - [Bling Carrier](/modulos/bling-carrier) — Bling Carrier para Magento
 
 ## Marketing
