@@ -5,6 +5,7 @@ export default defineConfig({
   lang: 'pt-BR',
   title: 'elOOm Ajuda',
   description: 'Documentação pública dos módulos Magento e dos temas elOOm.',
+  base: '/ajuda/',
   cleanUrls: true,
   lastUpdated: false,
   themeConfig: {
