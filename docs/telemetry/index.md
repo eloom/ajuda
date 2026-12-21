@@ -4,7 +4,7 @@ sidebar: false
 head:
   - - meta
     - http-equiv: refresh
-      content: "0; url=/modulos/telemetry"
+      content: "0; url=/ajuda/modulos/telemetry"
 ---
 
 # Página movida

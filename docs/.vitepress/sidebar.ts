@@ -12,6 +12,10 @@ export const sidebar = [
         "link": "/modulos/telemetry"
       },
       {
+        "text": "Dashboard Grafana",
+        "link": "/modulos/telemetry/grafana"
+      },
+      {
         "text": "i18n BR",
         "link": "/modulos/i18n-br"
       },

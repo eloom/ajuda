@@ -9,7 +9,7 @@ Catálogo dos módulos Magento elOOm. Cada página traz requisitos do `composer.
 ## Fundação
 
 - [Core](/modulos/core) — elOOm Core para Magento 2
-- [Telemetry](/modulos/telemetry) — OpenTelemetry para módulos Magento
+- [Telemetry](/modulos/telemetry) — Observabilidade da loja: métricas e logs no Grafana
 - [i18n BR](/modulos/i18n-br) — Tradução Português Brasil para Magento
 - [Mask BR](/modulos/mask-br) — Máscaras Português Brasil para Magento
 
