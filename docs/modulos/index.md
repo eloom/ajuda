@@ -20,7 +20,7 @@ Catálogo dos módulos Magento elOOm. Cada página traz requisitos do `composer.
 
 ## Frete
 
-- [Correios Frete](/modulos/correios-frete) — Frete com Correios para Magento
+- [Correios Frete](/modulos/correios-frete) — Cotação e rastreamento Correios para Magento
 - [Jadlog](/modulos/jadlog) — Cotação e rastreamento Jadlog para Magento
 
 ## ERP
